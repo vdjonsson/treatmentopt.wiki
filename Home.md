@@ -1,6 +1,6 @@
 # treatmentopt 
 
-## Treatment optimization algorithms
+### Treatment optimization algorithms
 
 These algorithms, founded in dynamics and control, are aimed at solving treatment/drug dosing strategies to control disease progression. These are implemented in a series of matlab or python modules. They address different aspects of treatment scheduling and have been applied to:
 
